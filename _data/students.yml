@@ -1,0 +1,30 @@
+labs:
+  - id: "ecnu-min"
+    name: "ECNU MIN Lab"
+    full_name: "Institute of Media, Information, and Network (M.I.N)"
+    institution: "School of Information and Electronic Engineering, East China Normal University (ECNU)"
+    url: "https://min.ecnu.edu.cn/"
+    logo: "/assets/img/ecnu-logo.svg"
+    photo: "/assets/img/ecnu-min-group.png"
+    caption: "ECNU MIN Lab group photo in front of the School of Information and Electronic Engineering, 2026"
+    description: >
+      I am currently a Zi Jiang Young Researcher at ECNU MIN Lab (led by Prof. Hongkai Xiong).
+      The lab conducts research across LLM training and inference optimization, multimedia communication and network scheduling,
+      deep reinforcement learning, generative and visual foundation models, and neural compression.
+
+  - id: "sjtu-min"
+    name: "SJTU MIN Lab"
+    full_name: "Institute of Media, Information, and Network (M.I.N)"
+    institution: "Department of Electronic Engineering, Shanghai Jiao Tong University (SJTU)"
+    url: "https://min.sjtu.edu.cn/"
+    logo: "/assets/img/sjtu-logo.svg"
+    photo: "/assets/img/sjtu-min-group.jpg"
+    caption: "SJTU MIN Lab Teachers’ Day group photo in front of the SEIEE Building, 2026"
+    description: >
+      I received my M.S. and Ph.D. degrees and completed my postdoctoral research at SJTU MIN Lab
+      (advised by Prof. Junni Zou and Prof. Hongkai Xiong), and continue to collaborate closely with faculty and students across both labs.
+
+mentoring: >
+  During my postdoctoral research at SJTU MIN Lab, I co-advised 4 M.S. students—3 received the SJTU Outstanding Graduate Award,
+  1 received the National Scholarship, and all 4 joined ByteDance upon graduation.
+intro_pdf: "https://faculty.ecnu.edu.cn/_upload/article/files/67/3f/8493860045d6b86cb6e4f3e410e8/5b4c34f2-99e3-4370-a272-65a607bc32bb.pdf"

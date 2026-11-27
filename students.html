@@ -1,0 +1,33 @@
+---
+layout: default
+title: Students
+permalink: /students/
+nav_id: students
+---
+<div class="header-large"><i class="fa-solid fa-graduation-cap fa-fw me-2"></i>Students &amp; Research Groups</div>
+
+<div class="custom-url">
+  {% for lab in site.data.students.labs %}
+  <div class="{% unless forloop.first %}mt-5{% endunless %}">
+    <h5 class="d-flex align-items-center mb-2">
+      <img class="logo me-2" src="{{ lab.logo }}" alt="{{ lab.name }}">
+      <a href="{{ lab.url }}" target="_blank" rel="noopener">{{ lab.name }}</a>
+      <span class="text-body-secondary ms-2 small">— {{ lab.full_name }}</span>
+    </h5>
+    <p class="mb-3">{{ lab.description }}</p>
+    <div>
+      <img class="lab-group-photo d-block mx-auto" src="{{ lab.photo }}" alt="{{ lab.name }} Group Photo">
+      <div class="text-end fst-italic fs-7 text-body-secondary mt-2">{{ lab.caption }}</div>
+    </div>
+  </div>
+  {% endfor %}
+
+  <div class="card bg-body-tertiary mt-5">
+    <div class="card-body last-p-mb-0">
+      <p class="mb-2"><b>Mentoring:</b> {{ site.data.students.mentoring }}</p>
+      <p>
+        Interested in joining our research projects at ECNU MIN Lab (especially undergraduate research internships and graduate collaborations)? Please see the <a href="/#prospective-students">Prospective students</a> section on the homepage or read the <a href="{{ site.data.students.intro_pdf }}" target="_blank" rel="noopener">ECNU MIN Lab Introduction (PDF)</a>.
+      </p>
+    </div>
+  </div>
+</div>

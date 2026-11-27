@@ -1,0 +1,42 @@
+- date: "Nov 2026"
+  html: '<a href="/publications/#kvfocus-neurips26">KVFocus</a> on perturbation-theoretic selective KV cache reuse in RAG is accepted to <strong>NeurIPS ’26</strong>!'
+- date: "Sep 2026"
+  html: '<a href="/publications/#ricci-ton26">Topology Optimization with Ricci Curvature-Based Metric for Communication Network Planning</a> is accepted to <strong>IEEE TON ’26</strong>!'
+- date: "Sep 2026"
+  html: '<a href="/publications/#oversquashing-tsp26">Tackling Over-squashing in Graph Neural Networks</a> is accepted to <strong>IEEE TSP ’26</strong>!'
+- date: "Sep 2026"
+  html: '<a href="/publications/#negdrive-vcip26">NegDrive: Negative Reinforcement to Enhance Reasoning Safety of Vision-Language-Action Models for Autonomous Driving</a> is accepted to <strong>VCIP ’26</strong> (<strong>Oral, Best Paper Finalist</strong>)!'
+- date: "Aug 2026"
+  html: '<a href="/publications/#lod-voxel-mm26">Progressive Level-of-Detail for Sparse Voxel Rasterization</a> is accepted to <strong>ACM Multimedia ’26</strong>!'
+- date: "Mar 2026"
+  html: 'Joined the School of Information and Electronic Engineering at <strong>East China Normal University (ECNU)</strong> as a Zi Jiang Young Researcher, and serving as Area Chair for <strong>NeurIPS ’26</strong>, <strong>ICLR ’26</strong>, and <strong>IEEE ICME ’26</strong>.'
+- date: "Jan 2026"
+  html: '<a href="/publications/#dcc26-er-lvc">Error-Resilient Learned Video Compression</a> is accepted to <strong>IEEE DCC ’26</strong>!'
+- date: "Dec 2025"
+  html: '<a href="/publications/#vcip25-live-streaming">Offline Meta-RL for Low-Latency Live Streaming</a> is accepted to <strong>VCIP ’25</strong>!'
+- date: "Aug 2025"
+  html: '<a href="/publications/#merina-plus-tcsvt25">MERINA+</a> and <a href="/publications/#pcac-tcsvt25">Geometry-Aware Point Cloud Attribute Compression</a> are accepted to <strong>IEEE TCSVT</strong>!'
+- date: "Jul 2025"
+  html: '<a href="/publications/#gabsplat-mm25">3DGabSplat: 3D Gabor Splatting for Frequency-adaptive Radiance Field Rendering</a> is accepted as an <strong>Oral</strong> paper at <strong>ACM Multimedia ’25</strong>!'
+- date: "Jun 2025"
+  html: 'Selected for the <strong>China National Postdoctoral Program for Innovative Talents</strong> (中国博士后创新人才支持计划).'
+- date: "May 2025"
+  html: '<a href="/publications/#ncvsd-icml25">Noise Conditional Variational Score Distillation</a> is accepted to <strong>ICML ’25</strong>!'
+- date: "Apr 2025"
+  html: '<a href="/publications/#icme25-metadiffusion">Meta-Diffusion Policy for RTC Bandwidth Prediction</a> is accepted to <strong>IEEE ICME ’25</strong>!'
+- date: "Mar 2025"
+  html: '<a href="/publications/#autofocus-cvpr25">Expert Trajectory Regularized DRL for Autofocus</a> is accepted to <strong>CVPR ’25</strong>!'
+- date: "Feb 2025"
+  html: '<a href="/publications/#auxt-iclr25">AuxT: Disentangled Training for Nonlinear Transform in Learned Image Compression</a> is accepted as a <strong>Spotlight</strong> paper at <strong>ICLR ’25</strong>!'
+- date: "Jan 2025"
+  html: '<a href="/publications/#gdplan-ton25">GDPlan</a> is accepted to <strong>IEEE TON</strong>, and <a href="/publications/#taleq-tcsvt25">Task-Adapted Learnable Embedded Quantization</a> is accepted to <strong>IEEE TCSVT</strong>!'
+- date: "Sep 2024"
+  html: '<a href="/publications/#fedmi-neurips24">Model-Data Mutual Information Regularization for Federated Learning</a> is accepted to <strong>NeurIPS ’24</strong>!'
+- date: "Jul 2024"
+  html: '<a href="/publications/#ot-mm24">Task-Oriented Multi-Bitstream Optimization via Optimal Transport</a> is accepted to <strong>ACM Multimedia ’24</strong>!'
+- date: "Oct 2023"
+  html: '<a href="/publications/#sf-tmm23">Successor Feature-Based Transfer RL for Video Rate Adaptation</a> is accepted to <strong>IEEE TMM</strong>!'
+- date: "Sep 2023"
+  html: '<a href="/publications/#drat-neurips23">Doubly Robust Augmented Transfer for Meta-Reinforcement Learning</a> is accepted to <strong>NeurIPS ’23</strong>!'
+- date: "Oct 2022"
+  html: '<a href="/publications/#merina-mm22">MERINA</a> received the <strong>Top Paper Award (Top 6/609)</strong> at <strong>ACM Multimedia ’22</strong>!'

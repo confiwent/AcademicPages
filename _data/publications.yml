@@ -1,0 +1,811 @@
+- id: "kvfocus-neurips26"
+  year: 2026
+  year_group: "2026"
+  venue_short: "NeurIPS ’26"
+  title: "KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG"
+  authors:
+    - "Shizhuo Zhang"
+    - "Nuowen Kan"
+    - "Chenglin Li"
+    - "Ruixiao Zhang"
+    - "Yifan Zhao"
+    - "Yuanpeng He"
+    - "Huixin Zhang"
+    - "Fan He"
+    - "Hang Xu"
+    - "Hao Zhang"
+    - "Wenrui Dai"
+    - "Junni Zou"
+    - "Hongkai Xiong"
+  venue_full: "Fortieth Conference on Neural Information Processing Systems (NeurIPS ’26), 2026"
+  paper_url: "https://openreview.net/forum?id=tTROr3ucO0"
+  code_url: "https://github.com/zhuo121/KVFocus"
+  highlight: true
+  thumbnail: "/assets/img/highlights/kvfocus-neurips26.png"
+  summary:
+    - "Reusing precomputed KV caches across retrieval-augmented generation (RAG) prompts reduces time-to-first-token (TTFT), yet cross-context mismatch on reused segments degrades answer quality by propagating through prefill attention into decode-time logits."
+    - "KVFocus derives a first-order perturbation analysis showing that answer-side error decomposes into a product of source-side V-drift and downstream suffix-to-segment attention concentration. Operationalizing this bound as a plug-and-play token-risk score achieves achieves an average 2.22× TTFT speedup at the cost of an 18% quality degradation over full prefill across 7–8B LLMs."
+  bibtex: |-
+    @inproceedings{zhang2026kvfocus,
+      title={KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG},
+      author={Zhang, Shizhuo and Kan, Nuowen and Li, Chenglin and Zhang, Ruixiao and Zhao, Yifan and He, Yuanpeng and Zhang, Huixin and He, Fan and Xu, Hang and Zhang, Hao and Dai, Wenrui and Zou, Junni and Xiong, Hongkai},
+      booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+      year={2026}
+    }
+
+- id: "ricci-ton26"
+  year: 2026
+  year_group: "2026"
+  venue_short: "IEEE TON ’26"
+  title: "Topology Optimization with Ricci Curvature-Based Metric for Communication Network Planning"
+  authors:
+    - "Xingyu Zhou"
+    - "Nuowen Kan"
+    - "Yiheng Jiang"
+    - "Junni Zou"
+    - "Wenrui Dai"
+    - "Chenglin Li"
+    - "Hongkai Xiong"
+  venue_full: "IEEE Transactions on Networking (TON), 2026"
+  paper_url: "https://ieeexplore.ieee.org/abstract/document/11718862/"
+  highlight: true
+  thumbnail: "/assets/img/highlights/ricci-ton26.png"
+  summary:
+    - "Large-scale communication network planning requires identifying structural bottlenecks and fragile links before traffic congestion or link failures degrade service."
+    - "We introduce a discrete Ricci curvature-based topological metric into communication network planning, characterizing negative-curvature bottlenecks and guiding capacity-aware topology optimization to substantially improve routing reliability and network throughput."
+  bibtex: |-
+    @article{zhou2026topology,
+      title={Topology Optimization with Ricci Curvature-Based Metric for Communication Network Planning},
+      author={Zhou, Xingyu and Kan, Nuowen and Jiang, Yiheng and Zou, Junni and Dai, Wenrui and Li, Chenglin and Xiong, Hongkai},
+      journal={IEEE Transactions on Networking},
+      year={2026}
+    }
+
+- id: "oversquashing-tsp26"
+  year: 2026
+  year_group: "2026"
+  venue_short: "IEEE TSP ’26"
+  title: "Tackling Over-squashing in Graph Neural Networks via Mitigating Topological Bottleneck With Random Walks Based Probabilistic Curvature Metric"
+  authors:
+    - "Yiheng Jiang"
+    - "Wenrui Dai"
+    - "Junni Zou"
+    - "Nuowen Kan"
+    - "Ziyang Zheng"
+    - "Chenglin Li"
+    - "Hongkai Xiong"
+  venue_full: "IEEE Transactions on Signal Processing (TSP), 2026"
+  paper_url: "https://ieeexplore.ieee.org/abstract/document/11716538"
+  highlight: false
+  bibtex: |-
+    @article{jiang2026oversquashing,
+      title={Tackling Over-squashing in Graph Neural Networks via Mitigating Topological Bottleneck With Random Walks Based Probabilistic Curvature Metric},
+      author={Jiang, Yiheng and Dai, Wenrui and Zou, Junni and Kan, Nuowen and Zheng, Ziyang and Li, Chenglin and Xiong, Hongkai},
+      journal={IEEE Transactions on Signal Processing},
+      year={2026}
+    }
+
+- id: "negdrive-vcip26"
+  year: 2026
+  year_group: "2026"
+  venue_short: "IEEE VCIP ’26"
+  award: "Oral · Best Paper Finalist"
+  title: "NegDrive: Negative Reinforcement to Enhance Reasoning Safety of Vision-Language-Action Models for Autonomous Driving"
+  authors:
+    - "Nuoqian Xiao"
+    - "Ruisong Yan"
+    - "Nuowen Kan"
+    - "Chenglin Li"
+    - "Wenrui Dai"
+    - "Junni Zou"
+    - "Yize Li"
+    - "Li Gao"
+    - "Chenliang Chang"
+    - "Hongkai Xiong"
+  venue_full: "IEEE International Conference on Visual Communications and Image Processing (VCIP ’26), Dec. 2026"
+  paper_url: ""
+  highlight: false
+  bibtex: |-
+    @inproceedings{xiao2026negdrive,
+      title={NegDrive: Negative Reinforcement to Enhance Reasoning Safety of Vision-Language-Action Models for Autonomous Driving},
+      author={Xiao, Nuoqian and Yan, Ruisong and Kan, Nuowen and Li, Chenglin and Dai, Wenrui and Zou, Junni and Li, Yize and Gao, Li and Chang, Chenliang and Xiong, Hongkai},
+      booktitle={IEEE International Conference on Visual Communications and Image Processing (VCIP)},
+      year={2026}
+    }
+
+- id: "lod-voxel-mm26"
+  year: 2026
+  year_group: "2026"
+  venue_short: "ACM MM ’26"
+  title: "Progressive Level-of-Detail for Sparse Voxel Rasterization with Layered Representation Learning"
+  authors:
+    - "Yaohan Jiang"
+    - "Nuowen Kan"
+    - "Chenglin Li"
+    - "Wenrui Dai"
+    - "Junni Zou"
+    - "Hongkai Xiong"
+  venue_full: "34th ACM International Conference on Multimedia (ACM MM ’26), 2026"
+  paper_url: "https://openreview.net/forum?id=uCpinrW6iz"
+  highlight: true
+  thumbnail: "/assets/img/highlights/lod-voxel-mm26.png"
+  summary:
+    - "Explicit sparse voxel representations enable fast novel-view synthesis, but managing large spatial resolutions and multi-scale scene geometry remains memory- and compute-intensive."
+    - "This paper proposes a progressive level-of-detail (LoD) framework coupled with layered representation learning that adaptively allocates sparse voxels across hierarchical detail levels, sustaining real-time rasterization frame rates while preserving crisp geometric details."
+  bibtex: |-
+    @inproceedings{jiang2026lod,
+      title={Progressive Level-of-Detail for Sparse Voxel Rasterization with Layered Representation Learning},
+      author={Jiang, Yaohan and Kan, Nuowen and Li, Chenglin and Dai, Wenrui and Zou, Junni and Xiong, Hongkai},
+      booktitle={Proceedings of the 34th ACM International Conference on Multimedia (MM)},
+      year={2026}
+    }
+
+- id: "dcc26-er-lvc"
+  year: 2026
+  year_group: "2026"
+  venue_short: "IEEE DCC ’26"
+  title: "Error-Resilient Learned Video Compression With Channel Importance-Aware Redundancy Allocation"
+  authors:
+    - "Hao Dong"
+    - "Nuowen Kan"
+    - "Wenrui Dai"
+    - "Shaohui Li"
+    - "Ziyang Zheng"
+    - "Chenglin Li"
+    - "Junni Zou"
+    - "Hongkai Xiong"
+  venue_full: "IEEE Data Compression Conference (DCC ’26), 2026"
+  paper_url: "https://ieeexplore.ieee.org/abstract/document/11510458/"
+  highlight: false
+  bibtex: |-
+    @inproceedings{dong2026error,
+      title={Error-Resilient Learned Video Compression With Channel Importance-Aware Redundancy Allocation},
+      author={Dong, Hao and Kan, Nuowen and Dai, Wenrui and Li, Shaohui and Zheng, Ziyang and Li, Chenglin and Zou, Junni and Xiong, Hongkai},
+      booktitle={IEEE Data Compression Conference (DCC)},
+      year={2026}
+    }
+
+- id: "vcip25-live-streaming"
+  year: 2025
+  year_group: "2025"
+  venue_short: "IEEE VCIP ’25"
+  title: "Learning to Optimize Low-Latency Live Streaming from Expertise: An Offline Meta-Reinforcement Learning Approach"
+  authors:
+    - "Yuhui Du"
+    - "Nuowen Kan"
+    - "Chenglin Li"
+    - "Junni Zou"
+    - "Ziyang Zheng"
+    - "Shaohui Li"
+    - "Wenrui Dai"
+    - "Qingli Li"
+    - "Hongkai Xiong"
+  venue_full: "IEEE International Conference on Visual Communications and Image Processing (VCIP ’25), 2025"
+  paper_url: "https://ieeexplore.ieee.org/abstract/document/11396796/"
+  highlight: false
+  bibtex: |-
+    @inproceedings{du2025learning,
+      title={Learning to Optimize Low-Latency Live Streaming from Expertise: An Offline Meta-Reinforcement Learning Approach},
+      author={Du, Yuhui and Kan, Nuowen and Li, Chenglin and Zou, Junni and Zheng, Ziyang and Li, Shaohui and Dai, Wenrui and Li, Qingli and Xiong, Hongkai},
+      booktitle={IEEE International Conference on Visual Communications and Image Processing (VCIP)},
+      year={2025}
+    }
+
+- id: "merina-plus-tcsvt25"
+  year: 2025
+  year_group: "2025"
+  venue_short: "IEEE TCSVT ’25"
+  title: "MERINA+: Improving Generalization for Neural Video Adaptation via Information-Theoretic Meta-Reinforcement Learning"
+  authors:
+    - "Nuowen Kan"
+    - "Chenglin Li"
+    - "Yuankun Jiang"
+    - "Wenrui Dai"
+    - "Junni Zou"
+    - "Hongkai Xiong"
+    - "Laura Toni"
+  venue_full: "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), Early Access, Aug. 2025"
+  paper_url: "https://ieeexplore.ieee.org/document/11119689"
+  code_url: "https://github.com/confiwent/merina-plus"
+  highlight: true
+  thumbnail: "/assets/img/highlights/merina-plus-tcsvt25.png"
+  summary:
+    - "Conventional deep reinforcement learning adaptive bitrate (ABR) algorithms struggle to generalize across heterogeneous, unseen network traces due to entangled representation of dynamics inference and control."
+    - "Building on MERINA, MERINA+ introduces an information-theoretic meta-reinforcement learning formulation that regulates latent context extraction via a mutual-information bottleneck, enabling rapid few-shot policy adaptation and consistently higher QoE under volatile unseen networks."
+  bibtex: |-
+    @article{kan2025merina,
+      title={MERINA+: Improving Generalization for Neural Video Adaptation via Information-Theoretic Meta-Reinforcement Learning},
+      author={Kan, Nuowen and Li, Chenglin and Jiang, Yuankun and Dai, Wenrui and Zou, Junni and Xiong, Hongkai and Toni, Laura},
+      journal={IEEE Transactions on Circuits and Systems for Video Technology},
+      year={2025}
+    }
+
+- id: "gabsplat-mm25"
+  year: 2025
+  year_group: "2025"
+  venue_short: "ACM MM ’25"
+  award: "Oral"
+  title: "3DGabSplat: 3D Gabor Splatting for Frequency-adaptive Radiance Field Rendering"
+  authors:
+    - "Junyu Zhou"
+    - "Yuyang Huang"
+    - "Wenrui Dai"
+    - "Junni Zou"
+    - "Ziyang Zheng"
+    - "Nuowen Kan"
+    - "Chenglin Li"
+    - "Hongkai Xiong"
+  venue_full: "33rd ACM International Conference on Multimedia (ACM MM ’25), Oct. 2025"
+  paper_url: "https://dl.acm.org/doi/abs/10.1145/3746027.3754855"
+  highlight: false
+  bibtex: |-
+    @inproceedings{zhou20253dgabsplat,
+      title={3DGabSplat: 3D Gabor Splatting for Frequency-adaptive Radiance Field Rendering},
+      author={Zhou, Junyu and Huang, Yuyang and Dai, Wenrui and Zou, Junni and Zheng, Ziyang and Kan, Nuowen and Li, Chenglin and Xiong, Hongkai},
+      booktitle={Proceedings of the 33rd ACM International Conference on Multimedia (MM)},
+      year={2025}
+    }
+
+- id: "pcac-tcsvt25"
+  year: 2025
+  year_group: "2025"
+  venue_short: "IEEE TCSVT ’25"
+  title: "Point Cloud Attribute Compression With Geometry-Aware Lifting-Based Multiscale Networks"
+  authors:
+    - "Xin Li"
+    - "Shaohui Li"
+    - "Wenrui Dai"
+    - "Han Li"
+    - "Nuowen Kan"
+    - "Chenglin Li"
+    - "Junni Zou"
+    - "Hongkai Xiong"
+  venue_full: "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), Early Access, Aug. 2025"
+  paper_url: "https://ieeexplore.ieee.org/document/11121912"
+  highlight: false
+  bibtex: |-
+    @article{li2025point,
+      title={Point Cloud Attribute Compression With Geometry-Aware Lifting-Based Multiscale Networks},
+      author={Li, Xin and Li, Shaohui and Dai, Wenrui and Li, Han and Kan, Nuowen and Li, Chenglin and Zou, Junni and Xiong, Hongkai},
+      journal={IEEE Transactions on Circuits and Systems for Video Technology},
+      year={2025}
+    }
+
+- id: "icme25-metadiffusion"
+  year: 2025
+  year_group: "2025"
+  venue_short: "IEEE ICME ’25"
+  title: "A Generalizable and Expressive Meta-Diffusion Policy for RTC Bandwidth Prediction"
+  authors:
+    - "Zhiyuan Chen"
+    - "Nuowen Kan"
+    - "Chenglin Li"
+    - "Wenrui Dai"
+    - "Junni Zou"
+    - "Hongkai Xiong"
+  venue_full: "IEEE International Conference on Multimedia and Expo (ICME ’25), Jul. 2025"
+  paper_url: ""
+  highlight: false
+  bibtex: |-
+    @inproceedings{chen2025generalizable,
+      title={A Generalizable and Expressive Meta-Diffusion Policy for RTC Bandwidth Prediction},
+      author={Chen, Zhiyuan and Kan, Nuowen and Li, Chenglin and Dai, Wenrui and Zou, Junni and Xiong, Hongkai},
+      booktitle={IEEE International Conference on Multimedia and Expo (ICME)},
+      year={2025}
+    }
+
+- id: "ncvsd-icml25"
+  year: 2025
+  year_group: "2025"
+  venue_short: "ICML ’25"
+  title: "Noise Conditional Variational Score Distillation"
+  authors:
+    - "Xinyu Peng"
+    - "Ziyang Zheng"
+    - "Yaoming Wang"
+    - "Han Li"
+    - "Nuowen Kan"
+    - "Wenrui Dai"
+    - "Chenglin Li"
+    - "Junni Zou"
+    - "Hongkai Xiong"
+  venue_full: "42nd International Conference on Machine Learning (ICML ’25), Jul. 2025"
+  paper_url: "https://icml.cc/virtual/2025/poster/45111"
+  highlight: false
+  bibtex: |-
+    @inproceedings{peng2025noise,
+      title={Noise Conditional Variational Score Distillation},
+      author={Peng, Xinyu and Zheng, Ziyang and Wang, Yaoming and Li, Han and Kan, Nuowen and Dai, Wenrui and Li, Chenglin and Zou, Junni and Xiong, Hongkai},
+      booktitle={International Conference on Machine Learning (ICML)},
+      year={2025}
+    }
+
+- id: "autofocus-cvpr25"
+  year: 2025
+  year_group: "2025"
+  venue_short: "CVPR ’25"
+  title: "Stabilizing and Accelerating Autofocus with Expert Trajectory Regularized Deep Reinforcement Learning"
+  authors:
+    - "Shouhang Zhu"
+    - "Chenglin Li"
+    - "Yuankun Jiang"
+    - "Li Wei"
+    - "Nuowen Kan"
+    - "Ziyang Zheng"
+    - "Wenrui Dai"
+    - "Junni Zou"
+    - "Hongkai Xiong"
+  venue_full: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR ’25), pp. 26440–26450, Jun. 2025"
+  paper_url: "https://cvpr.thecvf.com/virtual/2025/poster/35124"
+  highlight: true
+  thumbnail: "/assets/img/highlights/autofocus-cvpr25.png"
+  summary:
+    - "Learning-based autofocus methods often suffer from focus hunting—oscillatory back-and-forth lens movements during multi-step focusing."
+    - "We formulate multi-step autofocus as sequential decision-making with an actor-critic DRL framework initialized from a relative-movement predictor and regularized with curated oscillation-free expert trajectories, boosting both focusing accuracy and convergence stability."
+  bibtex: |-
+    @inproceedings{zhu2025stabilizing,
+      title={Stabilizing and Accelerating Autofocus with Expert Trajectory Regularized Deep Reinforcement Learning},
+      author={Zhu, Shouhang and Li, Chenglin and Jiang, Yuankun and Wei, Li and Kan, Nuowen and Zheng, Ziyang and Dai, Wenrui and Zou, Junni and Xiong, Hongkai},
+      booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+      pages={26440--26450},
+      year={2025}
+    }
+
+- id: "auxt-iclr25"
+  year: 2025
+  year_group: "2025"
+  venue_short: "ICLR ’25"
+  award: "Spotlight"
+  title: "On Disentangled Training for Nonlinear Transform in Learned Image Compression"
+  authors:
+    - "Han Li"
+    - "Shaohui Li"
+    - "Wenrui Dai"
+    - "Maida Cao"
+    - "Nuowen Kan"
+    - "Chenglin Li"
+    - "Junni Zou"
+    - "Hongkai Xiong"
+  venue_full: "13th International Conference on Learning Representations (ICLR ’25), Apr. 2025"
+  paper_url: "https://openreview.net/forum?id=U67J0QNtzo"
+  code_url: "https://github.com/qingshi9974/auxt"
+  highlight: true
+  thumbnail: "/assets/img/highlights/auxt-iclr25.png"
+  summary:
+    - "Deep nonlinear transforms in learned image compression (LIC) often take weeks to converge because they must simultaneously learn coarse energy compaction (feature decorrelation and uneven energy modulation) and fine distribution fitting."
+    - "We propose AuxT, a lightweight plug-and-play linear auxiliary transform built with wavelet-based linear shortcuts (WLSs) that handles coarse energy compaction, accelerating LIC training convergence by 2–3× while reducing BD-rate by ~1%."
+  bibtex: |-
+    @inproceedings{li2025disentangled,
+      title={On Disentangled Training for Nonlinear Transform in Learned Image Compression},
+      author={Li, Han and Li, Shaohui and Dai, Wenrui and Cao, Maida and Kan, Nuowen and Li, Chenglin and Zou, Junni and Xiong, Hongkai},
+      booktitle={International Conference on Learning Representations (ICLR)},
+      year={2025}
+    }
+
+- id: "nuq-tcsvt25"
+  year: 2025
+  year_group: "2025"
+  venue_short: "IEEE TCSVT ’25"
+  title: "Learnable Non-uniform Quantization With Sampling-based Optimization for Variable-Rate Learned Image Compression"
+  authors:
+    - "Shaohui Li"
+    - "Wenrui Dai"
+    - "Nuowen Kan"
+    - "Chenglin Li"
+    - "Junni Zou"
+    - "Hongkai Xiong"
+  venue_full: "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), vol. 35(8), pp. 8314–8329, Aug. 2025"
+  paper_url: "https://ieeexplore.ieee.org/document/10908223"
+  highlight: false
+  bibtex: |-
+    @article{li2025learnable,
+      title={Learnable Non-uniform Quantization With Sampling-based Optimization for Variable-Rate Learned Image Compression},
+      author={Li, Shaohui and Dai, Wenrui and Kan, Nuowen and Li, Chenglin and Zou, Junni and Xiong, Hongkai},
+      journal={IEEE Transactions on Circuits and Systems for Video Technology},
+      volume={35},
+      number={8},
+      pages={8314--8329},
+      year={2025}
+    }
+
+- id: "gdplan-ton25"
+  year: 2025
+  year_group: "2025"
+  venue_short: "IEEE TON ’25"
+  title: "GDPlan: Generative Network Planning via Graph Diffusion Model"
+  authors:
+    - "Nuowen Kan"
+    - "Sa Yan"
+    - "Junni Zou"
+    - "Wenrui Dai"
+    - "Xing Gao"
+    - "Chenglin Li"
+    - "Hongkai Xiong"
+  venue_full: "IEEE Transactions on Networking (TON), vol. 33(4), Aug. 2025"
+  paper_url: "https://ieeexplore.ieee.org/document/10858184"
+  highlight: true
+  thumbnail: "/assets/img/highlights/gdplan-ton25.png"
+  summary:
+    - "Adapting physical and IP network topologies to stochastic traffic demands is computationally prohibitive for conventional integer programming solvers and iterative learning methods."
+    - "GDPlan introduces the first conditional graph diffusion framework for network planning, decoupling capacity generation from feasibility refinement to achieve an order-of-magnitude speedup over commercial solvers like Gurobi at high solution quality."
+  bibtex: |-
+    @article{kan2025gdplan,
+      title={GDPlan: Generative Network Planning via Graph Diffusion Model},
+      author={Kan, Nuowen and Yan, Sa and Zou, Junni and Dai, Wenrui and Gao, Xing and Li, Chenglin and Xiong, Hongkai},
+      journal={IEEE Transactions on Networking},
+      volume={33},
+      number={4},
+      year={2025}
+    }
+
+- id: "taleq-tcsvt25"
+  year: 2025
+  year_group: "2025"
+  venue_short: "IEEE TCSVT ’25"
+  title: "Task-Adapted Learnable Embedded Quantization for Scalable Human-Machine Image Compression"
+  authors:
+    - "Shaohui Li"
+    - "Shuoyu Ma"
+    - "Wenrui Dai"
+    - "Nuowen Kan"
+    - "Fan Cheng"
+    - "Chenglin Li"
+    - "Junni Zou"
+    - "Hongkai Xiong"
+  venue_full: "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), vol. 35(5), pp. 4768–4783, May 2025"
+  paper_url: "https://ieeexplore.ieee.org/document/10824850"
+  highlight: false
+  bibtex: |-
+    @article{li2025task,
+      title={Task-Adapted Learnable Embedded Quantization for Scalable Human-Machine Image Compression},
+      author={Li, Shaohui and Ma, Shuoyu and Dai, Wenrui and Kan, Nuowen and Cheng, Fan and Li, Chenglin and Zou, Junni and Xiong, Hongkai},
+      journal={IEEE Transactions on Circuits and Systems for Video Technology},
+      volume={35},
+      number={5},
+      pages={4768--4783},
+      year={2025}
+    }
+
+- id: "jscc-aes25"
+  year: 2025
+  year_group: "2025"
+  venue_short: "Acta Electronica Sinica ’25"
+  title: "Joint Source-Channel Coding Based on Deep Compressed Sensing (基于深度压缩感知的联合信源信道编码方法研究)"
+  authors:
+    - "Hao Dong"
+    - "Shaohui Li"
+    - "Nuowen Kan"
+    - "Ziyang Zheng"
+    - "Wenrui Dai"
+    - "Hongkai Xiong"
+  venue_full: "Acta Electronica Sinica (电子学报), 2025"
+  paper_url: ""
+  highlight: false
+  bibtex: |-
+    @article{dong2025jscc,
+      title={Joint Source-Channel Coding Based on Deep Compressed Sensing},
+      author={Dong, Hao and Li, Shaohui and Kan, Nuowen and Zheng, Ziyang and Dai, Wenrui and Xiong, Hongkai},
+      journal={Acta Electronica Sinica},
+      year={2025}
+    }
+
+- id: "fedmi-neurips24"
+  year: 2024
+  year_group: "2024"
+  venue_short: "NeurIPS ’24"
+  title: "Improving Generalization in Federated Learning with Model-Data Mutual Information Regularization: A Posterior Inference Approach"
+  authors:
+    - "Hao Zhang"
+    - "Chenglin Li"
+    - "Nuowen Kan"
+    - "Ziyang Zheng"
+    - "Wenrui Dai"
+    - "Junni Zou"
+    - "Hongkai Xiong"
+  venue_full: "38th Conference on Neural Information Processing Systems (NeurIPS ’24), pp. 136646–136678, Dec. 2024"
+  paper_url: "https://openreview.net/forum?id=6lx34fpanw"
+  highlight: false
+  bibtex: |-
+    @inproceedings{zhang2024improving,
+      title={Improving Generalization in Federated Learning with Model-Data Mutual Information Regularization: A Posterior Inference Approach},
+      author={Zhang, Hao and Li, Chenglin and Kan, Nuowen and Zheng, Ziyang and Dai, Wenrui and Zou, Junni and Xiong, Hongkai},
+      booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+      pages={136646--136678},
+      year={2024}
+    }
+
+- id: "ot-mm24"
+  year: 2024
+  year_group: "2024"
+  venue_short: "ACM MM ’24"
+  title: "Task-Oriented Multi-Bitstream Optimization for Image Compression and Transmission via Optimal Transport"
+  authors:
+    - "Sa Yan"
+    - "Nuowen Kan"
+    - "Chenglin Li"
+    - "Wenrui Dai"
+    - "Junni Zou"
+    - "Hongkai Xiong"
+  venue_full: "32nd ACM International Conference on Multimedia (ACM MM ’24), pp. 3695–3703, Oct. 2024"
+  paper_url: "https://dl.acm.org/doi/10.1145/3664647.3681523"
+  framework_url: "/pic/mm24.png"
+  highlight: false
+  bibtex: |-
+    @inproceedings{yan2024task,
+      title={Task-Oriented Multi-Bitstream Optimization for Image Compression and Transmission via Optimal Transport},
+      author={Yan, Sa and Kan, Nuowen and Li, Chenglin and Dai, Wenrui and Zou, Junni and Xiong, Hongkai},
+      booktitle={Proceedings of the 32nd ACM International Conference on Multimedia (MM)},
+      pages={3695--3703},
+      year={2024}
+    }
+
+- id: "sf-tmm23"
+  year: 2023
+  year_group: "2023"
+  venue_short: "IEEE TMM ’23"
+  title: "Successor Feature-Based Transfer Reinforcement Learning for Video Rate Adaptation with Heterogeneous QoE Preferences"
+  authors:
+    - "Kexin Tang"
+    - "Nuowen Kan"
+    - "Yuankun Jiang"
+    - "Chenglin Li"
+    - "Wenrui Dai"
+    - "Junni Zou"
+    - "Hongkai Xiong"
+  venue_full: "IEEE Transactions on Multimedia (TMM), vol. 26, pp. 5340–5357, Nov. 2023"
+  paper_url: "https://ieeexplore.ieee.org/document/10314007"
+  framework_url: "/pic/tmm23.png"
+  highlight: false
+  bibtex: |-
+    @article{tang2023successor,
+      title={Successor Feature-Based Transfer Reinforcement Learning for Video Rate Adaptation with Heterogeneous QoE Preferences},
+      author={Tang, Kexin and Kan, Nuowen and Jiang, Yuankun and Li, Chenglin and Dai, Wenrui and Zou, Junni and Xiong, Hongkai},
+      journal={IEEE Transactions on Multimedia},
+      volume={26},
+      pages={5340--5357},
+      year={2023}
+    }
+
+- id: "drat-neurips23"
+  year: 2023
+  year_group: "2023"
+  venue_short: "NeurIPS ’23"
+  title: "Doubly Robust Augmented Transfer for Meta-Reinforcement Learning"
+  authors:
+    - "Yuankun Jiang"
+    - "Nuowen Kan"
+    - "Chenglin Li"
+    - "Wenrui Dai"
+    - "Junni Zou"
+    - "Hongkai Xiong"
+  venue_full: "37th Conference on Neural Information Processing Systems (NeurIPS ’23), pp. 77002–77012, Dec. 2023"
+  paper_url: "https://proceedings.neurips.cc/paper_files/paper/2023/hash/f31bf160569618084ba9bdc2a8de29d0-Abstract-Conference.html"
+  website_url: "https://neurips.cc/virtual/2023/poster/70281"
+  highlight: true
+  thumbnail: "/assets/img/highlights/drat-neurips23.png"
+  summary:
+    - "Sample transfer in sparse-reward meta-reinforcement learning typically assumes identical transition dynamics across tasks, failing when both reward functions and dynamics differ."
+    - "DRaT introduces a doubly robust augmented value estimator with interval-approximated optimal transition importance weights derived from an MSE upper bound, enabling safe cross-task sample transfer under simultaneous reward and dynamics mismatches."
+  bibtex: |-
+    @inproceedings{jiang2023doubly,
+      title={Doubly Robust Augmented Transfer for Meta-Reinforcement Learning},
+      author={Jiang, Yuankun and Kan, Nuowen and Li, Chenglin and Dai, Wenrui and Zou, Junni and Xiong, Hongkai},
+      booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+      pages={77002--77012},
+      year={2023}
+    }
+
+- id: "merina-mm22"
+  year: 2022
+  year_group: "2022"
+  venue_short: "ACM MM ’22"
+  award: "Oral · Top Paper Award (Top 6/609)"
+  title: "Improving Generalization for Neural Adaptive Video Streaming via Meta Reinforcement Learning"
+  authors:
+    - "Nuowen Kan"
+    - "Yuankun Jiang"
+    - "Chenglin Li"
+    - "Wenrui Dai"
+    - "Junni Zou"
+    - "Hongkai Xiong"
+  venue_full: "30th ACM International Conference on Multimedia (ACM MM ’22), pp. 3006–3016, Oct. 2022"
+  paper_url: "https://dl.acm.org/doi/abs/10.1145/3503161.3548331"
+  code_url: "https://github.com/confiwent/merina"
+  framework_url: "/pic/MM_22.png"
+  highlight: true
+  thumbnail: "/assets/img/highlights/mm22-merina.png"
+  summary:
+    - "Neural adaptive bitrate (ABR) algorithms trained via standard deep RL frequently overfit to training network traces and struggle to adapt when deployed under unfamiliar bandwidth dynamics."
+    - "MERINA detaches latent throughput-dynamics inference from a universal meta-policy, enabling rapid online adaptation across heterogeneous networks and winning a Top Paper Award (Top 6/609) at ACM Multimedia 2022."
+  bibtex: |-
+    @inproceedings{kan2022improving,
+      title={Improving Generalization for Neural Adaptive Video Streaming via Meta Reinforcement Learning},
+      author={Kan, Nuowen and Jiang, Yuankun and Li, Chenglin and Dai, Wenrui and Zou, Junni and Xiong, Hongkai},
+      booktitle={Proceedings of the 30th ACM International Conference on Multimedia (MM)},
+      pages={3006--3016},
+      year={2022}
+    }
+
+- id: "rapt360-tcsvt22"
+  year: 2022
+  year_group: "2022"
+  venue_short: "IEEE TCSVT ’22"
+  title: "RAPT360: Reinforcement Learning-Based Rate Adaptation for 360-degree Video Streaming with Adaptive Prediction and Tiling"
+  authors:
+    - "Nuowen Kan"
+    - "Junni Zou"
+    - "Chenglin Li"
+    - "Wenrui Dai"
+    - "Hongkai Xiong"
+  venue_full: "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), vol. 32(3), pp. 1607–1623, Mar. 2022"
+  paper_url: "https://ieeexplore.ieee.org/document/9419061?reason=concurrency"
+  framework_url: "/pic/tcsvt_21.png"
+  highlight: false
+  bibtex: |-
+    @article{kan2022rapt360,
+      title={RAPT360: Reinforcement Learning-Based Rate Adaptation for 360-degree Video Streaming with Adaptive Prediction and Tiling},
+      author={Kan, Nuowen and Zou, Junni and Li, Chenglin and Dai, Wenrui and Xiong, Hongkai},
+      journal={IEEE Transactions on Circuits and Systems for Video Technology},
+      volume={32},
+      number={3},
+      pages={1607--1623},
+      year={2022}
+    }
+
+- id: "bayesmpc-nossdav21"
+  year: 2021
+  year_group: "2021"
+  venue_short: "ACM NOSSDAV ’21"
+  award: "Oral"
+  title: "Uncertainty-Aware Robust Adaptive Video Streaming with Bayesian Neural Network and Model Predictive Control"
+  authors:
+    - "Nuowen Kan"
+    - "Chenglin Li"
+    - "Caiyi Yang"
+    - "Wenrui Dai"
+    - "Junni Zou"
+    - "Hongkai Xiong"
+  venue_full: "31st ACM Workshop on Network and Operating Systems Support for Digital Audio and Video (NOSSDAV ’21), pp. 18–24, Sep. 2021"
+  paper_url: "https://dl.acm.org/doi/abs/10.1145/3458306.3458872"
+  code_url: "https://github.com/confiwent/BayesMPC"
+  framework_url: "/pic/nossdav'21.png"
+  highlight: true
+  thumbnail: "/assets/img/highlights/nossdav21-bayesmpc.png"
+  summary:
+    - "Deterministic throughput predictors in Model Predictive Control (MPC) ABR streaming ignore prediction uncertainty, causing either conservative bitrate choices or costly rebuffering stalls under volatile bandwidth."
+    - "BayesMPC pairs a Bayesian neural network throughput predictor with uncertainty-aware robust MPC, dynamically deriving lower-bound throughput confidence intervals to optimize QoE safely under network fluctuations."
+  bibtex: |-
+    @inproceedings{kan2021uncertainty,
+      title={Uncertainty-Aware Robust Adaptive Video Streaming with Bayesian Neural Network and Model Predictive Control},
+      author={Kan, Nuowen and Li, Chenglin and Yang, Caiyi and Dai, Wenrui and Zou, Junni and Xiong, Hongkai},
+      booktitle={Proceedings of the 31st ACM Workshop on Network and Operating Systems Support for Digital Audio and Video (NOSSDAV)},
+      pages={18--24},
+      year={2021}
+    }
+
+- id: "multiuser-tcsvt21"
+  year: 2021
+  year_group: "2021"
+  venue_short: "IEEE TCSVT ’21"
+  title: "Multi-user Adaptive Video Delivery over Wireless Networks: A Physical Layer Resource-Aware Deep Reinforcement Learning Approach"
+  authors:
+    - "Kexin Tang"
+    - "Nuowen Kan"
+    - "Junni Zou"
+    - "Chenglin Li"
+    - "Xiao Fu"
+    - "Mingyi Hong"
+    - "Hongkai Xiong"
+  venue_full: "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), vol. 31(2), pp. 798–815, Feb. 2021"
+  paper_url: "https://ieeexplore.ieee.org/abstract/document/9035396"
+  framework_url: "/pic/tcsvt_20.png"
+  highlight: false
+  bibtex: |-
+    @article{tang2021multi,
+      title={Multi-user Adaptive Video Delivery over Wireless Networks: A Physical Layer Resource-Aware Deep Reinforcement Learning Approach},
+      author={Tang, Kexin and Kan, Nuowen and Zou, Junni and Li, Chenglin and Fu, Xiao and Hong, Mingyi and Xiong, Hongkai},
+      journal={IEEE Transactions on Circuits and Systems for Video Technology},
+      volume={31},
+      number={2},
+      pages={798--815},
+      year={2021}
+    }
+
+- id: "vcip19-multiuser"
+  year: 2019
+  year_group: "2020 and earlier"
+  venue_short: "IEEE VCIP ’19"
+  title: "Multiuser Video Streaming Rate Adaptation: A Physical Layer Resource-Aware Deep Reinforcement Learning Approach"
+  authors:
+    - "Kexin Tang"
+    - "Nuowen Kan"
+    - "Junni Zou"
+    - "Xiao Fu"
+    - "Mingyi Hong"
+    - "Hongkai Xiong"
+  venue_full: "IEEE Visual Communications and Image Processing (VCIP ’19), Dec. 2019"
+  paper_url: ""
+  highlight: false
+  bibtex: |-
+    @inproceedings{tang2019multiuser,
+      title={Multiuser Video Streaming Rate Adaptation: A Physical Layer Resource-Aware Deep Reinforcement Learning Approach},
+      author={Tang, Kexin and Kan, Nuowen and Zou, Junni and Fu, Xiao and Hong, Mingyi and Xiong, Hongkai},
+      booktitle={IEEE Visual Communications and Image Processing (VCIP)},
+      year={2019}
+    }
+
+- id: "icip19-multicast"
+  year: 2019
+  year_group: "2020 and earlier"
+  venue_short: "IEEE ICIP ’19"
+  award: "Oral"
+  title: "A Server-side Optimized Hybrid Multicast-Unicast Strategy for Multi-User Adaptive 360-Degree Video Streaming"
+  authors:
+    - "Nuowen Kan"
+    - "Chengming Liu"
+    - "Junni Zou"
+    - "Chenglin Li"
+    - "Hongkai Xiong"
+  venue_full: "IEEE International Conference on Image Processing (ICIP ’19), pp. 141–145, Sep. 2019"
+  paper_url: "https://ieeexplore.ieee.org/abstract/document/8803007"
+  slides_url: "https://drive.google.com/file/d/1y6tLxdk-TxEl9gnDd-EnFSwyXgHnoUKQ/view?usp=sharing"
+  framework_url: "/pic/icip_19.png"
+  highlight: false
+  bibtex: |-
+    @inproceedings{kan2019server,
+      title={A Server-side Optimized Hybrid Multicast-Unicast Strategy for Multi-User Adaptive 360-Degree Video Streaming},
+      author={Kan, Nuowen and Liu, Chengming and Zou, Junni and Li, Chenglin and Xiong, Hongkai},
+      booktitle={IEEE International Conference on Image Processing (ICIP)},
+      pages={141--145},
+      year={2019}
+    }
+
+- id: "icassp19-drl360"
+  year: 2019
+  year_group: "2020 and earlier"
+  venue_short: "IEEE ICASSP ’19"
+  title: "Deep Reinforcement Learning-based Rate Adaptation for Adaptive 360-degree Video Streaming"
+  authors:
+    - "Nuowen Kan"
+    - "Junni Zou"
+    - "Kexin Tang"
+    - "Chenglin Li"
+    - "Ning Liu"
+    - "Hongkai Xiong"
+  venue_full: "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP ’19), pp. 4030–4034, May 2019"
+  paper_url: "https://ieeexplore.ieee.org/document/8683779"
+  poster_url: "https://drive.google.com/file/d/1ZXA_Ut1n-HMu7117lQNG4i1EIK-ACOii/view?usp=sharing"
+  framework_url: "/pic/icassp_19.png"
+  highlight: false
+  bibtex: |-
+    @inproceedings{kan2019deep,
+      title={Deep Reinforcement Learning-based Rate Adaptation for Adaptive 360-degree Video Streaming},
+      author={Kan, Nuowen and Zou, Junni and Tang, Kexin and Li, Chenglin and Liu, Ning and Xiong, Hongkai},
+      booktitle={IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      pages={4030--4034},
+      year={2019}
+    }
+
+- id: "icip18-server360"
+  year: 2018
+  year_group: "2020 and earlier"
+  venue_short: "IEEE ICIP ’18"
+  title: "Server-side Rate Adaptation for Multi-User 360-Degree Video Streaming"
+  authors:
+    - "Chengming Liu"
+    - "Nuowen Kan"
+    - "Junni Zou"
+    - "Qin Yang"
+    - "Hongkai Xiong"
+  venue_full: "IEEE International Conference on Image Processing (ICIP ’18), pp. 3264–3268, Oct. 2018"
+  paper_url: "https://ieeexplore.ieee.org/document/8451447"
+  framework_url: "/pic/icip_18.png"
+  highlight: false
+  bibtex: |-
+    @inproceedings{liu2018server,
+      title={Server-side Rate Adaptation for Multi-User 360-Degree Video Streaming},
+      author={Liu, Chengming and Kan, Nuowen and Zou, Junni and Yang, Qin and Xiong, Hongkai},
+      booktitle={IEEE International Conference on Image Processing (ICIP)},
+      pages={3264--3268},
+      year={2018}
+    }

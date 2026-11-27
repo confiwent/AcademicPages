@@ -1,0 +1,96 @@
+awards:
+  - year: "2026"
+    title: "Grand Prize, SJTU Top 10 Vertical Domain Large Models Award"
+    note: "上海交通大学“十大垂直领域大模型”特等奖, Rank: 7"
+    major: true
+  - year: "2025"
+    title: "China National Postdoctoral Program for Innovative Talents"
+    note: "中国博士后创新人才支持计划"
+    major: true
+  - year: "2025"
+    title: "SJTU Siyuan Postdoctoral Fellow"
+    note: "上海交通大学“思源博士后”称号"
+    major: false
+  - year: "2024"
+    title: "Shanghai Super Postdoctoral Incentive Program"
+    note: "上海市超级博士后计划"
+    major: true
+  - year: "2024"
+    title: "Outstanding Ph.D. Graduate of Shanghai"
+    note: "Shanghai Municipal Government"
+    major: false
+  - year: "2023"
+    title: "Second Class Prize, Chinese Institute of Electronics Scientific and Technological Progress Award"
+    note: "Rank: 4/9"
+    major: true
+  - year: "2022"
+    title: "Top Paper Award (Top 6/609, First Author), ACM Multimedia 2022"
+    note: "CCF-A"
+    major: true
+  - year: "2022"
+    title: "First Class Prize, Shanghai Scientific and Technological Progress Award"
+    note: "Rank: 14/15"
+    major: true
+  - year: "2022"
+    title: "Huawei Scholarship, Shanghai Jiao Tong University"
+    note: "First Class"
+    major: false
+  - year: "2019"
+    title: "SMICS MengNing Scholarship, Shanghai Jiao Tong University"
+    note: "First Class"
+    major: false
+  - year: "2016"
+    title: "National Encouragement Scholarship"
+    note: ""
+    major: false
+  - year: "2015"
+    title: "First Prize, FPGA Application System Design Invitational Competition"
+    note: "Jiangsu Province"
+    major: false
+
+grants:
+  - period: "2026–2030"
+    role: "Sub-project PI"
+    title: "NSFC Major Program (62595731): Information Theory and Controllable Coding for Data Elements"
+    amount: "Ongoing"
+  - period: "2025–2027"
+    role: "PI"
+    title: "NSFC Young Scientists Project (62401366): Real-Time Interactive Transmission for Volumetric Videos Based on Graph Diffusion Generative Model"
+    amount: "Ongoing"
+  - period: "2026–2027"
+    role: "Sub-project PI"
+    title: "Shanghai STCSM International Cooperation / KOSTAL Joint Project: Multimodal Intelligent Parsing of Complex Requirements Documents for Advanced Manufacturing"
+    amount: "Ongoing"
+  - period: "2024–2026"
+    role: "PI"
+    title: "China National Postdoctoral Program for Innovative Talents (BX20250407): Adaptive Transmission for Volumetric Videos Based on Deep Graph Generation"
+    amount: "Completed"
+  - period: "2024–2026"
+    role: "PI"
+    title: "China Postdoctoral Science Foundation General Project (2024M751976): Layered Representation and Adaptive Transmission of Immersive Videos"
+    amount: "Completed"
+
+service:
+  - category: "Chairing & Organizing Roles"
+    items:
+      - "Area Chair, Advances in Neural Information Processing Systems (NeurIPS) 2026"
+      - "Area Chair, International Conference on Learning Representations (ICLR) 2026"
+      - "Area Chair, IEEE International Conference on Multimedia and Expo (ICME) 2026"
+      - "Website Chair, The 8th Chinese Conference on Pattern Recognition and Computer Vision (PRCV) 2025"
+      - "Conference Volunteer, The 9th International Conference on Image and Graphics (ICIG) 2017"
+  - category: "Journal Reviewer"
+    items:
+      - "IEEE Journal on Selected Areas in Communications (JSAC)"
+      - "IEEE Transactions on Multimedia (TMM)"
+      - "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)"
+      - "IEEE Transactions on Mobile Computing (TMC)"
+  - category: "Conference Reviewer"
+    items:
+      - "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2026"
+      - "International Conference on Machine Learning (ICML) 2026"
+      - "Advances in Neural Information Processing Systems (NeurIPS) 2025"
+      - "International Conference on Learning Representations (ICLR) 2025"
+      - "ACM International Conference on Multimedia (ACM MM) 2022, 2023, 2024"
+      - "IEEE International Conference on Communications (ICC) 2023, 2024"
+      - "IEEE Global Communications Conference (GLOBECOM)"
+      - "IEEE Wireless Communications and Networking Conference (WCNC) 2023"

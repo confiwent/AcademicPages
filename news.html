@@ -1,0 +1,15 @@
+---
+layout: default
+title: News
+permalink: /news/
+nav_id: home
+---
+<div class="header-large"><i class="fa-solid fa-radio fa-fw me-2"></i>News</div>
+<div class="news-list custom-url">
+  {% for item in site.data.news %}
+  <div class="d-flex">
+    <div class="news-date">{{ item.date }}</div>
+    <div>{{ item.html }}</div>
+  </div>
+  {% endfor %}
+</div>

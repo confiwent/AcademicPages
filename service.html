@@ -1,0 +1,39 @@
+---
+layout: default
+title: Awards & Service
+permalink: /service/
+nav_id: service
+---
+<div class="header-large"><i class="fa-solid fa-award fa-fw me-2"></i>Honors &amp; Awards</div>
+<div class="custom-url">
+  <ul class="list-space-1">
+    {% for item in site.data.awards_service.awards %}
+    <li>
+      <b>{{ item.year }}:</b> {{ item.title }}{% if item.note and item.note != "" %} <span class="text-body-secondary">({{ item.note }})</span>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</div>
+
+<div class="header-large"><i class="fa-solid fa-hand-holding-dollar fa-fw me-2"></i>Research Grants</div>
+<div class="custom-url">
+  <ul class="list-space-1">
+    {% for g in site.data.awards_service.grants %}
+    <li>
+      <b>{{ g.period }}</b> <span class="badge bg-light text-dark border me-1">{{ g.role }}</span> {{ g.title }} <span class="text-body-secondary">({{ g.amount }})</span>
+    </li>
+    {% endfor %}
+  </ul>
+</div>
+
+<div class="header-large"><i class="fa-solid fa-users fa-fw me-2"></i>Academic Service</div>
+<div class="custom-url">
+  {% for group in site.data.awards_service.service %}
+  <h5 class="mt-4 mb-2">{{ group.category }}</h5>
+  <ul class="list-space-1">
+    {% for entry in group.items %}
+    <li>{{ entry }}</li>
+    {% endfor %}
+  </ul>
+  {% endfor %}
+</div>

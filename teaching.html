@@ -1,0 +1,43 @@
+---
+layout: default
+title: Teaching
+permalink: /teaching/
+nav_id: teaching
+---
+<div class="header-large"><i class="fa-solid fa-chalkboard-user fa-fw me-2"></i>Teaching</div>
+
+{% for school in site.data.teaching.schools %}
+<div class="mt-4">
+  <h5 class="d-flex align-items-center mb-3">
+    <img class="logo me-2" src="{{ school.logo }}" alt="{{ school.name }}">
+    <span>{{ school.name }} <span class="text-body-secondary">({{ school.role }})</span></span>
+  </h5>
+  {% if school.courses and school.courses.size > 0 %}
+  <table class="table custom-url">
+    <tbody>
+      {% for course in school.courses %}
+      <tr class="course">
+        <td>{{ course.term }}</td>
+        <td>
+          {% if course.url and course.url != "" %}
+            <a href="{{ course.url }}" target="_blank" rel="noopener">{{ course.title }}</a>
+          {% else %}
+            {{ course.title }}
+          {% endif %}
+          {% if course.award and course.award != "" %}
+            <br><span class="badge text-bg-gold mt-1"><i class="fa-solid fa-award me-1"></i><i>{{ course.award }}</i></span>
+          {% endif %}
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <div class="card bg-body-tertiary">
+    <div class="card-body text-body-secondary">
+      {{ school.empty_note }}
+    </div>
+  </div>
+  {% endif %}
+</div>
+{% endfor %}

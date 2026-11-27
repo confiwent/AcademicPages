@@ -1,0 +1,9 @@
+schools:
+  - name: "ECNU"
+    role: "instructor"
+    logo: "/assets/img/ecnu-logo.svg"
+    courses:
+      - term: "Spring 2027"
+        title: "Signals and Systems (信号与系统)"
+        url: ""
+        award: ""

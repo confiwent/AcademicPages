@@ -1,0 +1,201 @@
+---
+layout: default
+nav_id: home
+---
+{% assign p = site.data.profile %}
+
+<!-- Hero / Profile Card -->
+<div id="profile-card" class="d-flex flex-wrap-reverse justify-content-center align-items-center p-3 mt-4 row-gap-1 column-gap-4">
+  <div>
+    <h3 class="my-3">{{ p.name }}</h3>
+    <p class="mb-2">
+      {% for t in p.titles %}
+        {{ t }}<br>
+      {% endfor %}
+      <span class="profile-university">
+        <img src="{{ p.affiliation_logo }}" alt="ECNU">{{ p.affiliation }}
+      </span>
+    </p>
+    <p class="mb-1">
+      <i class="fa-solid fa-envelope fa-fw me-1"></i>
+      <span class="email cursor-pointer" data-bs-toggle="tooltip" data-bs-custom-class="custom-tooltip" data-user="{{ p.email_user }}" data-domain="{{ p.email_domain }}" data-tld="{{ p.email_tld }}" data-bs-title="Copy email address"></span>
+    </p>
+    <p class="mb-2">
+      <i class="fa-solid fa-compass fa-fw me-1"></i>{{ p.office }}
+    </p>
+    <ul class="nav mt-1">
+      {% for item in p.social %}
+      <li class="nav-item">
+        <a class="nav-link px-2 ps-0 text-body fs-5" href="{{ item.url }}" target="_blank" rel="noopener" data-bs-toggle="tooltip" data-bs-custom-class="custom-tooltip" data-bs-title="{{ item.name }}" aria-label="{{ item.name }}">
+          <i class="{{ item.icon }}"></i>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  <div>
+    <img id="profile-picture" src="{{ p.avatars[0] }}" data-avatars='{{ p.avatars | jsonify }}' alt="{{ p.name }}">
+  </div>
+</div>
+
+<!-- About me -->
+<div class="header-medium"><i class="fa-regular fa-id-card fa-fw me-2"></i>About me</div>
+<div class="custom-url">
+  <p>
+    I am a Zi Jiang Young Researcher in the School of Information and Electronic Engineering at <a href="https://www.ecnu.edu.cn/" target="_blank" rel="noopener">East China Normal University (ECNU)</a>, which I joined in March 2026 (official ECNU <a href="{{ p.faculty_url }}" target="_blank" rel="noopener">faculty page</a>). Previously, I conducted postdoctoral research and received my Ph.D. in Computer Science (2024) and M.S. in Electronics and Communications Engineering from <a href="https://www.sjtu.edu.cn/" target="_blank" rel="noopener">Shanghai Jiao Tong University (SJTU)</a>, advised by <a href="https://min.sjtu.edu.cn/" target="_blank" rel="noopener">Prof. Junni Zou and Prof. Hongkai Xiong</a>. Before that, I received my B.S. degree in Information Engineering from Nanjing University of Aeronautics and Astronautics (NUAA).
+  </p>
+</div>
+
+<!-- Research overview -->
+<div class="header-medium"><i class="fa-solid fa-flask fa-fw me-2"></i>Research overview</div>
+<div class="custom-url">
+  <p>
+    Working closely with the <i class="fa-solid fa-hat-wizard lab-icon text-mediumblue"></i><a href="https://min.ecnu.edu.cn/" target="_blank" rel="noopener">ECNU MIN Lab</a> and <a href="https://min.sjtu.edu.cn/" target="_blank" rel="noopener">SJTU MIN Lab</a>, my research sits at the intersection of <b>artificial intelligence</b>, <b>multimedia communication</b>, and <b>network optimization</b>, with a current focus on <strong class="text-ochre">learning-augmented video delivery and networked systems &amp; LLM/VLM serving</strong>:
+  </p>
+
+  <ul class="fa-ul research-focus-list">
+    <li>
+      <span class="fa-li"><i class="fa-solid fa-gears text-teal fs-7"></i></span>
+      AI for multimedia communication and generative/geometric network topology optimization
+      <span class="venue-inline">[<a href="/publications/#ricci-ton26">ton26</a>, <a href="/publications/#gdplan-ton25">ton25</a>, <a href="/publications/#merina-plus-tcsvt25">tcsvt25</a>]</span>
+    </li>
+    <li>
+      <span class="fa-li"><i class="fa-solid fa-server text-violet fs-7"></i></span>
+      AI infrastructure, collective communication, and KV-cache inference serving
+      <span class="venue-inline">[<a href="/publications/#kvfocus-neurips26">neurips26</a>]</span>
+    </li>
+    <li>
+      <span class="fa-li"><i class="fa-solid fa-video text-royalblue fs-7"></i></span>
+      Deep reinforcement learning and vision-language-action (VLA) models for embodied and autonomous systems
+      <span class="venue-inline">[<a href="/publications/#negdrive-vcip26">vcip26</a>, <a href="/publications/#autofocus-cvpr25">cvpr25</a>, <a href="/publications/#drat-neurips23">neurips23</a>]</span>
+    </li>
+  </ul>
+
+  <p class="mt-3 mb-2">My previous and ongoing research has also advanced several foundational areas:</p>
+  <ul class="previous-work-list">
+    <li>
+      <span class="research-category">Adaptive video streaming</span>
+      meta-RL bitrate adaptation <span class="venue-inline">[<a href="/publications/#merina-mm22">mm22</a>, <a href="/publications/#merina-plus-tcsvt25">tcsvt25</a>, <a href="/publications/#vcip25-live-streaming">vcip25</a>]</span>, uncertainty-aware MPC <span class="venue-inline">[<a href="/publications/#bayesmpc-nossdav21">nossdav21</a>]</span>, 360° &amp; wireless streaming <span class="venue-inline">[<a href="/publications/#rapt360-tcsvt22">tcsvt22</a>, <a href="/publications/#multiuser-tcsvt21">tcsvt21</a>]</span>
+    </li>
+    <li>
+      <span class="research-category">Network planning &amp; graph learning</span>
+      graph diffusion planning <span class="venue-inline">[<a href="/publications/#gdplan-ton25">ton25</a>]</span>, Ricci curvature optimization <span class="venue-inline">[<a href="/publications/#ricci-ton26">ton26</a>, <a href="/publications/#oversquashing-tsp26">tsp26</a>]</span>
+    </li>
+    <li>
+      <span class="research-category">Neural compression &amp; 3D vision</span>
+      disentangled LIC training <span class="venue-inline">[<a href="/publications/#auxt-iclr25">iclr25</a>]</span>, sparse voxel &amp; Gabor splatting <span class="venue-inline">[<a href="/publications/#lod-voxel-mm26">mm26</a>, <a href="/publications/#gabsplat-mm25">mm25</a>]</span>, point cloud &amp; video coding <span class="venue-inline">[<a href="/publications/#pcac-tcsvt25">tcsvt25</a>, <a href="/publications/#dcc26-er-lvc">dcc26</a>]</span>
+    </li>
+    <li>
+      <span class="research-category">Reinforcement &amp; generative learning</span>
+      meta-RL transfer <span class="venue-inline">[<a href="/publications/#drat-neurips23">neurips23</a>]</span>, score distillation <span class="venue-inline">[<a href="/publications/#ncvsd-icml25">icml25</a>]</span>, federated generalization <span class="venue-inline">[<a href="/publications/#fedmi-neurips24">neurips24</a>]</span>
+    </li>
+  </ul>
+
+  <p class="mt-3">
+    My work has been supported by the NSFC Young Scientists Project (2025-2027), an NSFC Major Program sub-project (2026-2030), the <b>China National Postdoctoral Program for Innovative Talents</b> (2024-2026), and the Shanghai Super Postdoctoral Incentive Program (2024). It has been recognized with the <b>ACM Multimedia Top Paper Award</b> (2022, Top 6/609, first author), the Second Class Prize of the Chinese Institute of Electronics Scientific and Technological Progress Award (2023), the First Class Prize of the Shanghai Scientific and Technological Progress Award (2022), and the SJTU Top 10 Vertical Domain Large Models Grand Prize (2026). See <a href="/service/">Awards &amp; Service</a> for details.
+  </p>
+</div>
+
+<!-- Recent news -->
+<div class="header-medium"><i class="fa-solid fa-radio fa-fw me-2"></i>Recent news</div>
+<div class="news-list custom-url">
+  {% for item in site.data.news limit:8 %}
+  <div class="d-flex">
+    <div class="news-date">{{ item.date }}</div>
+    <div>{{ item.html }}</div>
+  </div>
+  {% endfor %}
+</div>
+<div class="mt-2">
+  <a class="icon-link icon-link-hover fw-normal text-royalblue" href="/news/">Older news <i class="fa-solid fa-angle-right bi"></i></a>
+</div>
+
+<!-- Prospective students -->
+<div class="header-medium" id="prospective-students"><i class="fa-solid fa-feather fa-fw me-2"></i>Prospective students</div>
+<div class="custom-url">
+  <p class="mb-2">
+    <i class="fw-medium">Looking for motivated students:</i> I am actively working with students across ECNU and SJTU on LLM inference systems, network optimization, reinforcement learning, and vision-language-action (VLA) models.
+  </p>
+  <ul class="list-space-1">
+    <li>
+      <b>Undergraduate students:</b> Highly self-motivated undergraduates (especially from ECNU and nearby universities) interested in hands-on systems/AI research, top-conference publications, or thesis projects are warmly encouraged to reach out! Strong coding skills in Python/PyTorch/C++ and solid mathematical foundations are a plus.
+    </li>
+    <li>
+      <b>Prospective M.S. &amp; Ph.D. students:</b> If you are applying to ECNU or interested in co-advised projects within the <a href="/students/">ECNU / SJTU MIN Lab</a>, please send me an email with your CV, transcripts, and a brief note on your research interests (see also the <a href="{{ site.data.students.intro_pdf }}" target="_blank" rel="noopener">ECNU MIN Lab Introduction PDF</a>).
+    </li>
+  </ul>
+  <div class="card bg-body-tertiary mt-3">
+    <div class="card-body last-p-mb-0">
+      <div class="card-title fw-medium">
+        <i class="fa-regular fa-lightbulb fa-fw me-1 text-goldenrod"></i>Tips for reaching out
+      </div>
+      <p class="small">
+        When emailing, please attach your CV and academic transcript, briefly highlight one or two projects, competitions, or papers you have worked on, and mention which direction on this page excites you most. Concise, specific emails help us quickly match you with an active research topic.
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- Research highlights -->
+<div class="header-medium"><i class="fa-solid fa-highlighter fa-fw me-2"></i>Research highlights</div>
+{% assign highlights = site.data.publications | where: "highlight", true %}
+{% for paper in highlights %}
+<div class="research-highlight" id="hl-{{ paper.id }}">
+  <hr>
+  <div class="row g-0">
+    <div class="col-md-8 pe-0 pe-md-4 pb-3 pb-md-0">
+      <div class="d-flex flex-wrap gap-1 mb-2">
+        <span class="badge bg-success-subtle border border-success-subtle text-success-emphasis"><i>{{ paper.venue_short }}</i></span>
+        {% if paper.award and paper.award != "" %}
+        <span class="badge text-bg-gold"><i class="fa-solid fa-award me-1"></i><i>{{ paper.award }}</i></span>
+        {% endif %}
+      </div>
+      <div class="paper-title fs-6">{{ paper.title }}</div>
+      <div class="paper-authors mt-1">
+        {% for author in paper.authors %}
+          {% if author == "Nuowen Kan" %}
+            <span class="text-body fw-normal">{{ author }}</span>{% unless forloop.last %}, {% endunless %}
+          {% else %}
+            <span>{{ author }}</span>{% unless forloop.last %}, {% endunless %}
+          {% endif %}
+        {% endfor %}
+      </div>
+      {% include paper_links.html paper=paper prefix="hl" %}
+      {% if paper.summary %}
+      <div class="mt-3">
+        <a class="icon-link icon-link-hover fw-normal text-royalblue" data-bs-toggle="collapse" href="#summary-hl-{{ paper.id }}" role="button" aria-expanded="false" aria-controls="summary-hl-{{ paper.id }}">Read summary <i class="fa-solid fa-angle-right bi"></i></a>
+      </div>
+      {% endif %}
+    </div>
+    <div class="col-md-4 mt-2 text-md-end research-highlight-thumbnail">
+      <img src="{{ paper.thumbnail }}" alt="{{ paper.title }}" loading="lazy">
+    </div>
+  </div>
+
+  {% if paper.summary %}
+  <div class="collapse mt-3" id="summary-hl-{{ paper.id }}">
+    <div class="card bg-body-tertiary">
+      <div class="card-body last-p-mb-0">
+        {% for para in paper.summary %}
+        <p>{{ para }}</p>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+  {% endif %}
+
+  {% if paper.bibtex and paper.bibtex != "" %}
+  <div class="collapse mt-2" id="cite-hl-{{ paper.id }}">
+    <div class="card bg-body-tertiary bibtex-card">
+      <div class="card-body py-2 px-3">
+        <div class="d-flex justify-content-between align-items-center mb-1">
+          <span class="small fw-medium text-body-secondary">BibTeX</span>
+          <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-2 copy-bibtex-btn" data-bibtex-target="bib-hl-{{ paper.id }}"><i class="fa-regular fa-copy me-1"></i>Copy</button>
+        </div>
+        <pre class="bibtex-pre" id="bib-hl-{{ paper.id }}">{{ paper.bibtex | escape }}</pre>
+      </div>
+    </div>
+  </div>
+  {% endif %}
+</div>
+{% endfor %}

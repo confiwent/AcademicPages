@@ -1,29 +1,14 @@
-title: Nuowen Kan
-url: "https://main.nuowen.pro"
+title: "Nuowen Kan"
+url: "https://nuowen.top"
 baseurl: ""
+permalink: pretty
+description: "Nuowen Kan (阚诺文) — Zi Jiang Young Researcher at East China Normal University (ECNU)."
 
 markdown: kramdown
-#ins_logo: "./bits-logo.png"
 
-tracking_id: Nuowen Kan, 阚诺文
-keywords: Nuowen Kan
-
-footer: yes
-footer_url: "https://main.nuowen.pro"
-# footer_text: "Page design by Ankit Sultana"
-
-sass:
-    style: compressed
-    sass_dir: _sass
-
-nav:
- - name: "Home"
-   link: "/"
- - name: "Publication"
-   link: "publication"
- - name: "Resume"
-   link: "NuowenKan-Resume-0818.pdf"
-#  - name: "Blog"
-#    link: "http://blog.nuowen.pro"
-
-theme: jekyll-theme-cayman
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - vendor

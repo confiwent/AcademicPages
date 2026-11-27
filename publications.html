@@ -1,0 +1,62 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+nav_id: publications
+---
+<div class="header-large"><i class="fa-solid fa-book-open fa-fw me-2"></i>Publications</div>
+
+{% assign year_groups = "2026|2025|2024|2023|2022|2021|2020 and earlier" | split: "|" %}
+{% for yg in year_groups %}
+  {% assign group_papers = site.data.publications | where: "year_group", yg %}
+  {% if group_papers.size > 0 %}
+    <div class="header-small">{{ yg }}</div>
+    {% for paper in group_papers %}
+    <div class="paper" id="{{ paper.id }}">
+      <div class="d-flex flex-wrap gap-1">
+        <span class="badge bg-success-subtle border border-success-subtle text-success-emphasis"><i>{{ paper.venue_short }}</i></span>
+        {% if paper.award and paper.award != "" %}
+        <span class="badge text-bg-gold"><i class="fa-solid fa-award me-1"></i><i>{{ paper.award }}</i></span>
+        {% endif %}
+      </div>
+      <div class="paper-title">{{ paper.title }}</div>
+      <div class="paper-authors">
+        {% for author in paper.authors %}
+          {% if author == "Nuowen Kan" %}
+            <span class="text-body fw-normal">{{ author }}</span>{% unless forloop.last %}, {% endunless %}
+          {% else %}
+            <span>{{ author }}</span>{% unless forloop.last %}, {% endunless %}
+          {% endif %}
+        {% endfor %}
+      </div>
+      <div class="paper-venue">In <i>{{ paper.venue_full }}</i></div>
+      {% include paper_links.html paper=paper prefix="pub" %}
+      {% if paper.bibtex and paper.bibtex != "" %}
+      <div class="collapse mt-2" id="cite-pub-{{ paper.id }}">
+        <div class="card bg-body-tertiary bibtex-card">
+          <div class="card-body py-2 px-3">
+            <div class="d-flex justify-content-between align-items-center mb-1">
+              <span class="small fw-medium text-body-secondary">BibTeX</span>
+              <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-2 copy-bibtex-btn" data-bibtex-target="bib-pub-{{ paper.id }}"><i class="fa-regular fa-copy me-1"></i>Copy</button>
+            </div>
+            <pre class="bibtex-pre" id="bib-pub-{{ paper.id }}">{{ paper.bibtex | escape }}</pre>
+          </div>
+        </div>
+      </div>
+      {% endif %}
+    </div>
+    {% endfor %}
+  {% endif %}
+{% endfor %}
+
+<div class="header-large" id="patents"><i class="fa-solid fa-certificate fa-fw me-2"></i>Patents</div>
+<div class="patent-list">
+  <ul class="list-space-2">
+    {% for pat in site.data.patents %}
+    <li>
+      <b>{{ pat.title }}</b> ({{ pat.country }}: {{ pat.number }}, granted {{ pat.granted }})<br>
+      <span class="text-body-secondary">{{ pat.inventors }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</div>

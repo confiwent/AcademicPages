@@ -1,0 +1,25 @@
+{% assign paper = include.paper %}
+{% assign cid = include.prefix | append: "-" | append: paper.id %}
+<div class="paper-links mt-1">
+  {% if paper.paper_url and paper.paper_url != "" %}
+  <a role="button" class="btn btn-sm btn-outline-dark" href="{{ paper.paper_url }}" target="_blank" rel="noopener"><i class="fa-regular fa-file-lines"></i>Paper</a>
+  {% endif %}
+  {% if paper.bibtex and paper.bibtex != "" %}
+  <button type="button" class="btn btn-sm btn-outline-dark" data-bs-toggle="collapse" data-bs-target="#cite-{{ cid }}" aria-expanded="false" aria-controls="cite-{{ cid }}"><i class="fa-solid fa-quote-left"></i>Cite</button>
+  {% endif %}
+  {% if paper.website_url and paper.website_url != "" %}
+  <a role="button" class="btn btn-sm btn-outline-dark" href="{{ paper.website_url }}" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i>Website</a>
+  {% endif %}
+  {% if paper.code_url and paper.code_url != "" %}
+  <a role="button" class="btn btn-sm btn-outline-dark" href="{{ paper.code_url }}" target="_blank" rel="noopener"><i class="fa-solid fa-code"></i>Code</a>
+  {% endif %}
+  {% if paper.framework_url and paper.framework_url != "" %}
+  <a role="button" class="btn btn-sm btn-outline-dark" href="{{ paper.framework_url }}" target="_blank" rel="noopener"><i class="fa-regular fa-image"></i>Framework</a>
+  {% endif %}
+  {% if paper.poster_url and paper.poster_url != "" %}
+  <a role="button" class="btn btn-sm btn-outline-dark" href="{{ paper.poster_url }}" target="_blank" rel="noopener"><i class="fa-regular fa-image"></i>Poster</a>
+  {% endif %}
+  {% if paper.slides_url and paper.slides_url != "" %}
+  <a role="button" class="btn btn-sm btn-outline-dark" href="{{ paper.slides_url }}" target="_blank" rel="noopener"><i class="fa-regular fa-file-powerpoint"></i>Slides</a>
+  {% endif %}
+</div>
