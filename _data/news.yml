@@ -1,5 +1,7 @@
 - date: "Dec 2026"
   html: 'Three papers (as corresponding author) are accepted to <strong>ICLR ’27</strong>: <a href="/publications/#hesitation-iclr27">From Hesitation to Intuition: Internalizing Test-Time Adaptation into LLM Agents via On-Policy Self-Distillation</a>, <a href="/publications/#papodrive-iclr27">PapoDrive: Pattern-Aware Policy Optimization for Safe and Efficient Driving Vision-Language-Action Model</a>, and <a href="/publications/#ducomem-iclr27">DuCoMem: Efficient Long-Term Memory for LLMs through Dual Compression and Local Recovery</a>!'
+- date: "Dec 2026"
+  html: 'Our paper <a href="/publications/#negdrive-vcip26">NegDrive: Negative Reinforcement to Enhance Reasoning Safety of Vision-Language-Action Models for Autonomous Driving</a> (as corresponding author) received the <strong>Best Paper Award</strong> at <strong>IEEE VCIP ’26</strong>! See photos in <a href="/misc/">Misc</a>.'
 - date: "Nov 2026"
   html: '<a href="/publications/#kvfocus-neurips26">KVFocus</a> on perturbation-theoretic selective KV cache reuse in RAG is accepted to <strong>NeurIPS ’26</strong>!'
 - date: "Sep 2026"

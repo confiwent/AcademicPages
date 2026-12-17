@@ -1,5 +1,11 @@
-heading: "Lab Life & Retreats"
+heading: "Highlights & Lab Life"
 slides:
+  - image: "/assets/img/misc/vcip26-best-paper-ceremony.jpg"
+    alt: "IEEE VCIP 2026 Best Paper Award Ceremony for NegDrive"
+    caption: "Dec 2026 — IEEE VCIP ’26 Best Paper Award Ceremony (NegDrive)"
+  - image: "/assets/img/misc/vcip26-best-paper-announcement.jpg"
+    alt: "IEEE VCIP 2026 Best Paper Award Announcement Slide for NegDrive"
+    caption: "Dec 2026 — IEEE VCIP ’26 Best Paper Award Announcement (NegDrive)"
   - image: "/assets/img/misc/retreat-2026-guizhou.jpg"
     alt: "2026 MIN Lab Retreat at Huangguoshu Waterfall, Guizhou"
     caption: "2026 Lab Retreat — Huangguoshu Waterfall, Guizhou (贵州·黄果树瀑布)"
@@ -28,6 +34,6 @@ slides:
     alt: "2017 MIN Lab Retreat in Shenzhen and Hong Kong"
     caption: "2017 Lab Retreat — Shenzhen & Hong Kong (广东·深圳、香港)"
 description: >
-  Life in the Institute of Media, Information, and Network (MIN Lab) goes beyond papers and experiments.
-  Every year we gather for our annual lab meeting, talent showcases, and team-building retreats across China—from
-  Guizhou’s Huangguoshu Waterfall, Mount Lu, and Mount Mogan to Yunnan, Shenzhen/Hong Kong, and Shanghai’s bays and islands.
+  Memorable moments beyond daily research—from conference highlights such as receiving the IEEE VCIP ’26 Best Paper Award
+  to annual meetings, talent showcases, and MIN Lab team-building retreats across China, spanning Guizhou’s Huangguoshu Waterfall,
+  Mount Lu, Mount Mogan, Yunnan, Shenzhen/Hong Kong, and Shanghai’s bays and islands.

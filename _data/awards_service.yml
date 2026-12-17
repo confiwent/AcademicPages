@@ -1,5 +1,9 @@
 awards:
   - year: "2026"
+    title: "Best Paper Award (Corresponding Author), IEEE VCIP 2026"
+    note: "NegDrive: Negative Reinforcement to Enhance Reasoning Safety of Vision-Language-Action Models for Autonomous Driving"
+    major: true
+  - year: "2026"
     title: "Grand Prize, SJTU Top 10 Vertical Domain Large Models Award"
     note: "上海交通大学“十大垂直领域大模型”特等奖, Rank: 7"
     major: true
