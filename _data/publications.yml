@@ -1,3 +1,81 @@
+- id: "hesitation-iclr27"
+  year: 2027
+  year_group: "2027"
+  venue_short: "ICLR ’27"
+  title: "From Hesitation to Intuition: Internalizing Test-Time Adaptation into LLM Agents via On-Policy Self-Distillation"
+  authors:
+    - "Ming Yu"
+    - "Caiyi Yang"
+    - "Nuowen Kan"
+    - "Chenglin Li"
+    - "Hao Zhang"
+    - "Haohang Xu"
+    - "Ziyang Zheng"
+    - "Wenrui Dai"
+    - "Junni Zou"
+    - "Hongkai Xiong"
+  venue_full: "15th International Conference on Learning Representations (ICLR ’27), 2027"
+  paper_url: ""
+  highlight: false
+  bibtex: |-
+    @inproceedings{yu2027hesitation,
+      title={From Hesitation to Intuition: Internalizing Test-Time Adaptation into LLM Agents via On-Policy Self-Distillation},
+      author={Yu, Ming and Yang, Caiyi and Kan, Nuowen and Li, Chenglin and Zhang, Hao and Xu, Haohang and Zheng, Ziyang and Dai, Wenrui and Zou, Junni and Xiong, Hongkai},
+      booktitle={International Conference on Learning Representations (ICLR)},
+      year={2027}
+    }
+
+- id: "papodrive-iclr27"
+  year: 2027
+  year_group: "2027"
+  venue_short: "ICLR ’27"
+  title: "PapoDrive: Pattern-Aware Policy Optimization for Safe and Efficient Driving Vision-Language-Action Model"
+  authors:
+    - "Ruisong Yan"
+    - "Nuowen Kan"
+    - "Chenglin Li"
+    - "Lisheng Wu"
+    - "Lei Zhou"
+    - "Hao Zhang"
+    - "Wenrui Dai"
+    - "Junni Zou"
+    - "Hongkai Xiong"
+  venue_full: "15th International Conference on Learning Representations (ICLR ’27), 2027"
+  paper_url: ""
+  highlight: false
+  bibtex: |-
+    @inproceedings{yan2027papodrive,
+      title={PapoDrive: Pattern-Aware Policy Optimization for Safe and Efficient Driving Vision-Language-Action Model},
+      author={Yan, Ruisong and Kan, Nuowen and Li, Chenglin and Wu, Lisheng and Zhou, Lei and Zhang, Hao and Dai, Wenrui and Zou, Junni and Xiong, Hongkai},
+      booktitle={International Conference on Learning Representations (ICLR)},
+      year={2027}
+    }
+
+- id: "ducomem-iclr27"
+  year: 2027
+  year_group: "2027"
+  venue_short: "ICLR ’27"
+  title: "DuCoMem: Efficient Long-Term Memory for LLMs through Dual Compression and Local Recovery"
+  authors:
+    - "Caiyi Yang"
+    - "Nuowen Kan"
+    - "Chenglin Li"
+    - "Ming Yu"
+    - "Hao Zhang"
+    - "Wenrui Dai"
+    - "Junni Zou"
+    - "Hongkai Xiong"
+  venue_full: "15th International Conference on Learning Representations (ICLR ’27), 2027"
+  paper_url: ""
+  highlight: false
+  bibtex: |-
+    @inproceedings{yang2027ducomem,
+      title={DuCoMem: Efficient Long-Term Memory for LLMs through Dual Compression and Local Recovery},
+      author={Yang, Caiyi and Kan, Nuowen and Li, Chenglin and Yu, Ming and Zhang, Hao and Dai, Wenrui and Zou, Junni and Xiong, Hongkai},
+      booktitle={International Conference on Learning Representations (ICLR)},
+      year={2027}
+    }
+
 - id: "kvfocus-neurips26"
   year: 2026
   year_group: "2026"
